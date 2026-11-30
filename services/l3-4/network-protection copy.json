@@ -1,0 +1,20 @@
+{
+    "@context": "https://schema.org/",
+    "@graph": [
+        {
+            "@type": "WebPage",
+            "@id": "https://ddos-guard.ru/pricing#webpage",
+            "url": "https://ddos-guard.ru/pricing",
+            "name": "Цены на услуги защиты от DDoS-атак",
+            "description": "Актуальные цены на защиту от DDoS-атак. Все тарифы в одном месте — подберите оптимальный вариант под свои бизнес-задачи.",
+            "inLanguage": "ru",
+            "mainEntity": {
+                "@id": "urn:ddosguard:ru:network-protection"
+            },
+            "isPartOf": {
+                "@type": "WebSite",
+                "@id": "urn:ddosguard:ru:site"
+            }
+        }
+    ]
+}
