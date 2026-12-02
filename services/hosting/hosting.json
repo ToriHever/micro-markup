@@ -115,7 +115,7 @@
                         },
                         {
                             "@type": "PropertyValue",
-                            "@id": "urn:ddosguard:ru:spec:bandwidth",
+                            "@id": "urn:ddosguard:ru:spec:bandwidth-1",
                             "name": "Легитимная полоса пропускания",
                             "maxValue": 10,
                             "unitText": "Гбит/с"
