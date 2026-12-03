@@ -58,7 +58,7 @@
                             "@type": "PropertyValue",
                             "@id": "urn:ddosguard:ru:spec:sla",
                             "name": "Гарантированная доступность (SLA)",
-                            "value": "99.95",
+                            "value": "до 99.95",
                             "unitText": "%"
                         },
                         {
@@ -72,62 +72,55 @@
                             "@type": "PropertyValue",
                             "@id": "urn:ddosguard:ru:spec:cdn",
                             "name": "Сеть CDN",
-                            "value": true
+                            "value": "Да"
                         },
                         {
                             "@type": "PropertyValue",
                             "@id": "urn:ddosguard:ru:spec:dns",
                             "name": "Сеть DNS",
-                            "value": true
+                            "value": "Да"
                         },
                         {
                             "@type": "PropertyValue",
                             "@id": "urn:ddosguard:ru:spec:sup24",
                             "name": "Круглосуточная техподдержка (24/7)",
-                            "value": true
+                            "value": "Да"
                         },
                         {
                             "@type": "PropertyValue",
                             "@id": "urn:ddosguard:ru:spec:ssl",
                             "name": "Бесплатные SSL-сертификаты от Let’s Encrypt",
-                            "value": true
-                        },
-                        {
-                            "@type": "PropertyValue",
-                            "@id": "urn:ddosguard:ru:spec:bandwidth",
-                            "name": "Легитимная полоса пропускания",
-                            "maxValue": 10,
-                            "unitText": "Гбит/с"
+                            "value": "Да"
                         },
                         {
                             "@type": "PropertyValue",
                             "@id": "urn:ddosguard:ru:spec:l7",
                             "name": "Защита от DDoS-атак на прикладном уровне",
-                            "value": true
+                            "value": "Да"
                         },
                         {
                             "@type": "PropertyValue",
                             "@id": "urn:ddosguard:ru:spec:l3-4",
                             "name": "Защита от DDoS-атак на сетевом и протокольном уровне",
-                            "value": true
+                            "value": "Да"
                         },
                         {
                             "@type": "PropertyValue",
                             "@id": "urn:ddosguard:ru:spec:pay-attacks",
                             "name": "Плата за отраженные атаки",
-                            "value": false
+                            "value": "Нет"
                         },
                         {
                             "@type": "PropertyValue",
                             "@id": "urn:ddosguard:ru:spec:geo-network",
                             "name": "Геораспределенная сеть узлов фильтрации трафика",
-                            "value": true
+                            "value": "Да"
                         },
                         {
                             "@type": "PropertyValue",
                             "@id": "urn:ddosguard:ru:spec:traffic-limit",
-                            "name": "Без ограничений по трафику",
-                            "value": false
+                            "name": "Ограничение по трафику",
+                            "value": "Нет"
                         },
                         {
                             "@type": "PropertyValue",
@@ -139,61 +132,15 @@
                             "@type": "PropertyValue",
                             "@id": "urn:ddosguard:ru:spec:analytics",
                             "name": "Статистика и аналитика трафика в реальном времени",
-                            "value": true
+                            "value": "Да"
                         },
                         {
                             "@type": "PropertyValue",
-                            "@id": "urn:ddosguard:ru:spec:ip-lists",
-                            "name": "Управление черными и белыми списками IP",
-                            "value": true
-                        },
-                        {
-                            "@type": "PropertyValue",
-                            "@id": "urn:ddosguard:ru:spec:panels",
-                            "name": "Панели управления cPanel, Plesk, ISPmanager",
-                            "value": "Дополнительная услуга"
-                        },
-                        {
-                            "@type": "PropertyValue",
-                            "@id": "urn:ddosguard:ru:spec:admin",
-                            "name": "Администрирование сервера",
-                            "value": "Дополнительная услуга"
-                        },
-                        {
-                            "@type": "PropertyValue",
-                            "@id": "urn:ddosguard:ru:spec:migration",
-                            "name": "Перенос проекта",
-                            "value": "Дополнительная услуга"
-                        },
-                        {
-                            "@type": "PropertyValue",
-                            "@id": "urn:ddosguard:ru:spec:ipmi",
-                            "name": "Удаленный доступ к серверу через IPMI",
-                            "value": true
-                        },
-                        {
-                            "@type": "PropertyValue",
-                            "@id": "urn:ddosguard:ru:spec:raid",
-                            "name": "Подключение накопителей по схеме RAID",
-                            "value": "RAID 0, RAID 1, RAID 1+0"
-                        },
-                        {
-                            "@type": "PropertyValue",
-                            "@id": "urn:ddosguard:ru:spec:auto-install",
-                            "name": "Автоматическая установка ОС и дополнительного ПО",
-                            "value": true
-                        },
-                        {
-                            "@type": "PropertyValue",
-                            "@id": "urn:ddosguard:ru:spec:overload",
-                            "name": "Защита от перегрузок при всплесках легитимной нагрузки",
-                            "value": true
-                        },
-                        {
-                            "@type": "PropertyValue",
-                            "@id": "urn:ddosguard:ru:spec:add-ip",
-                            "name": "Дополнительный выделенный IP-адрес",
-                            "value": "Дополнительная услуга"
+                            "@id": "urn:ddosguard:ru:spec:discount",
+                            "name": "Скидка при оплате за 3/6/12 месяцев",
+                            "minValue": 10,
+                            "maxValue": 20,
+                            "unitText": "%"
                         },
                         {
                             "@type": "PropertyValue",
@@ -206,51 +153,120 @@
                             "@id": "urn:ddosguard:ru:spec:l3-4-attacks",
                             "name": "Защита от атак на сетевом и транспортном уровне (L3–L4) — виды атак",
                             "value": "SYN-флуд; SYN-ACK-флуд; ACK/PUSH-ACK-флуд; RST/FIN-флуд; атаки поддельными TCP-сессиями (fake session, multiple SYN-ACK, multiple ACK); UDP-флуд; UDP-фрагментационный флуд; ICMP-флуд (Ping-флуд); ICMP-фрагментационный флуд (Nuke); Ping of Death; IP-фрагментационные атаки (Teardrop, IP Null); TCP Null; Smurf; Fraggle; DNS-флуд; амплификационные атаки (DNS, NTP, SSDP, SNMP, Memcached, CharGEN); NTP-флуд; VoIP/SIP-флуд; Type-of-Service флуд"
-                        }
-                    ],
-                    "review": [
-                        {
-                            "@type": "Review",
-                            "reviewBody": "Недавно начали пользоваться услугой, со своей задачей справляется, нормальный сервис",
-                            "author": {
-                                "@type": "Person",
-                                "name": "Сергей Е."
-                            },
-                            "sourceOrganization": {
-                                "@type": "Organization",
-                                "name": "Яндекс"
-                            },
-                            "reviewRating": {
-                                "@type": "Rating",
-                                "ratingValue": "5"
-                            }
                         },
                         {
-                            "@type": "Review",
-                            "reviewBody": "Могу похвалить скорость обработки обращений у поддержки, очень толковая команда. И еще индивидуальный подход, всегда готовы вникнуть в конкретный кейс и предложить решение проблемы. Практически всегда есть возможность кастомно добавить нужные настройки даже если на тарифе этого нет",
-                            "author": {
-                                "@type": "Person",
-                                "name": "Никита"
-                            },
-                            "sourceOrganization": {
-                                "@type": "Organization",
-                                "name": "Яндекс"
-                            },
-                            "reviewRating": {
-                                "@type": "Rating",
-                                "ratingValue": "5"
-                            }
+                            "@type": "PropertyValue",
+                            "@id": "urn:ddosguard:ru:spec:auto-install",
+                            "name": "Автоматическая установка ОС и дополнительного ПО",
+                            "value": "Да"
+                        },
+                        {
+                            "@type": "PropertyValue",
+                            "@id": "urn:ddosguard:ru:spec:bandwidth",
+                            "name": "Легитимная полоса пропускания",
+                            "minValue": 1,
+                            "maxValue": 10,
+                            "unitText": "Гбит/с"
+                        },
+                        {
+                            "@type": "PropertyValue",
+                            "@id": "urn:ddosguard:ru:spec:panels",
+                            "name": "Лицензии на панели управления cPanel, Plesk, ISPmanager",
+                            "value": "Дополнительная услуга"
+                        },
+                        {
+                            "@type": "PropertyValue",
+                            "@id": "urn:ddosguard:ru:spec:admin",
+                            "name": "Администрирование сервера",
+                            "value": "Дополнительная услуга"
+                        },
+                        {
+                            "@type": "PropertyValue",
+                            "@id": "urn:ddosguard:ru:spec:migration",
+                            "name": "Перенос проекта",
+                            "value": "Дополнительная услуга (в рамках администрирования)"
+                        },
+                        {
+                            "@type": "PropertyValue",
+                            "@id": "urn:ddosguard:ru:spec:ip-lists",
+                            "name": "Управление черными и белыми списками IP",
+                            "value": "Да"
+                        },
+                        {
+                            "@type": "PropertyValue",
+                            "@id": "urn:ddosguard:ru:spec:add-ip",
+                            "name": "Дополнительный выделенный IP-адрес",
+                            "value": "Дополнительная услуга"
+                        },
+                        {
+                            "@type": "PropertyValue",
+                            "@id": "urn:ddosguard:ru:spec:local-network",
+                            "name": "Возможность объединить виртуальные машины в локальную сеть (без ограничений по трафику)",
+                            "value": "Дополнительная услуга"
+                        },
+                        {
+                            "@type": "PropertyValue",
+                            "@id": "urn:ddosguard:ru:spec:ipmi",
+                            "name": "Удаленный доступ к серверу через IPMI",
+                            "value": "Да"
+                        },
+                        {
+                            "@type": "PropertyValue",
+                            "@id": "urn:ddosguard:ru:spec:raid",
+                            "name": "Конфигурация RAID",
+                            "value": "программный (по умолчанию) / аппаратный (опционально)"
+                        },
+                        {
+                            "@type": "PropertyValue",
+                            "@id": "urn:ddosguard:ru:spec:overload",
+                            "name": "Защита от перегрузок при всплесках легитимной нагрузки",
+                            "value": "Да"
                         }
                     ],
-                    "aggregateRating": {
-                        "@type": "AggregateRating",
-                        "bestRating": 5,
-                        "worstRating": 1,
-                        "ratingValue": 4.8,
-                        "reviewCount": 118
+                
+                "review": [
+                    {
+                        "@type": "Review",
+                        "reviewBody": "Недавно начали пользоваться услугой, со своей задачей справляется, нормальный сервис",
+                        "author": {
+                            "@type": "Person",
+                            "name": "Сергей Е."
+                        },
+                        "sourceOrganization": {
+                            "@type": "Organization",
+                            "name": "Яндекс"
+                        },
+                        "reviewRating": {
+                            "@type": "Rating",
+                            "ratingValue": "5"
+                        }
                     },
-                    "url": "https://ddos-guard.ru/server"
-                }
-            ]
-        }
-    ]
+                    {
+                        "@type": "Review",
+                        "reviewBody": "Могу похвалить скорость обработки обращений у поддержки, очень толковая команда. И еще индивидуальный подход, всегда готовы вникнуть в конкретный кейс и предложить решение проблемы. Практически всегда есть возможность кастомно добавить нужные настройки даже если на тарифе этого нет",
+                        "author": {
+                            "@type": "Person",
+                            "name": "Никита"
+                        },
+                        "sourceOrganization": {
+                            "@type": "Organization",
+                            "name": "Яндекс"
+                        },
+                        "reviewRating": {
+                            "@type": "Rating",
+                            "ratingValue": "5"
+                        }
+                    }
+                ],
+                "aggregateRating": {
+                    "@type": "AggregateRating",
+                    "bestRating": 5,
+                    "worstRating": 1,
+                    "ratingValue": 4.8,
+                    "reviewCount": 118
+                },
+                "url": "https://ddos-guard.ru/server"
+            }
+        ]
+    }
+]
